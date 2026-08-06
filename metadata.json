@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ระบบบันทึกคะแนนพฤติกรรมนักเรียน",
+  "description": "ระบบจัดการข้อมูล คะแนนพฤติกรรม และการตัดเกรดของนักเรียน โรงเรียนจระเข้หินสังฆกิจวิทยา",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
